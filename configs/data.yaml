@@ -1,0 +1,38 @@
+# Dataset collection, filtering, and stratified 5-way sharding settings (Stage 1).
+datasets:
+  exebench:
+    hf_name: jordiae/exebench
+    raw_dir: data/raw/exebench
+    splits:
+      train: train_real_simple_io
+      val: valid_real
+      test: test_real
+  codenet:
+    hf_name: Samsoup/CodeNet
+    raw_dir: data/raw/codenet
+    language: C
+    splits:
+      train: train.jsonl
+      val: validation.jsonl
+      test: test_in_distribution.jsonl
+
+filtering:
+  single_function_only: true
+  require_compilable: true
+  require_tests_pass: true
+  require_positive_gap: true
+  max_tokens: 2048
+  deduplicate_across_splits: true
+  max_train_per_dataset: 2500
+  max_eval_per_dataset: 250
+
+splits:
+  seed: 42
+  output_dir: data/processed
+
+sharding:
+  num_shards: 5
+  stratify_by:
+    - dataset
+    - gap_bucket
+  shards_dir: data/teacher_pairs/shards

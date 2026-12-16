@@ -1,0 +1,193 @@
+{
+  "files": {
+    "shard_0": {
+      "count": 1000,
+      "filename": "shard_0.jsonl",
+      "path": "data/teacher_pairs/shards/shard_0.jsonl",
+      "sha256": "1fb7be85d139e13368fa424c3b2e39e51141350344fc6439a6c77f3a688773a3"
+    },
+    "shard_1": {
+      "count": 1000,
+      "filename": "shard_1.jsonl",
+      "path": "data/teacher_pairs/shards/shard_1.jsonl",
+      "sha256": "b156bd0f4884fa79fd97288b46cedde0cc68041be9de31842c58e839d125e585"
+    },
+    "shard_2": {
+      "count": 1000,
+      "filename": "shard_2.jsonl",
+      "path": "data/teacher_pairs/shards/shard_2.jsonl",
+      "sha256": "7daa017daffa2245c082c19f2eabdb5822856e6f02d23f0a0fda81d39b6df472"
+    },
+    "shard_3": {
+      "count": 1000,
+      "filename": "shard_3.jsonl",
+      "path": "data/teacher_pairs/shards/shard_3.jsonl",
+      "sha256": "0d8940772f5b4514248ce96fe9e2865e4478b634c13f1349c7dc14fbc3e8665b"
+    },
+    "shard_4": {
+      "count": 1000,
+      "filename": "shard_4.jsonl",
+      "path": "data/teacher_pairs/shards/shard_4.jsonl",
+      "sha256": "bc71bce2ce275f35e8c3fdc6634797a7eaf2c0870aea722d95f9c7d17cdd1513"
+    }
+  },
+  "num_shards": 5,
+  "seed": 42,
+  "shards": {
+    "0": {
+      "by_dataset": {
+        "codenet": 500,
+        "exebench": 500
+      },
+      "by_gap_bucket": {
+        "q0": 253,
+        "q1": 258,
+        "q2": 241,
+        "q3": 248
+      },
+      "by_stratum": {
+        "codenet:q0": 127,
+        "codenet:q1": 123,
+        "codenet:q2": 126,
+        "codenet:q3": 124,
+        "exebench:q0": 126,
+        "exebench:q1": 135,
+        "exebench:q2": 115,
+        "exebench:q3": 124
+      },
+      "count": 1000,
+      "filename": "shard_0.jsonl",
+      "max_gap_bytes": 1367,
+      "mean_gap_bytes": 96.047,
+      "median_gap_bytes": 54.0,
+      "min_gap_bytes": 1,
+      "sha256": "1fb7be85d139e13368fa424c3b2e39e51141350344fc6439a6c77f3a688773a3",
+      "shard_id": 0
+    },
+    "1": {
+      "by_dataset": {
+        "codenet": 500,
+        "exebench": 500
+      },
+      "by_gap_bucket": {
+        "q0": 252,
+        "q1": 258,
+        "q2": 242,
+        "q3": 248
+      },
+      "by_stratum": {
+        "codenet:q0": 126,
+        "codenet:q1": 124,
+        "codenet:q2": 126,
+        "codenet:q3": 124,
+        "exebench:q0": 126,
+        "exebench:q1": 134,
+        "exebench:q2": 116,
+        "exebench:q3": 124
+      },
+      "count": 1000,
+      "filename": "shard_1.jsonl",
+      "max_gap_bytes": 1609,
+      "mean_gap_bytes": 103.325,
+      "median_gap_bytes": 54.0,
+      "min_gap_bytes": 1,
+      "sha256": "b156bd0f4884fa79fd97288b46cedde0cc68041be9de31842c58e839d125e585",
+      "shard_id": 1
+    },
+    "2": {
+      "by_dataset": {
+        "codenet": 500,
+        "exebench": 500
+      },
+      "by_gap_bucket": {
+        "q0": 252,
+        "q1": 258,
+        "q2": 241,
+        "q3": 249
+      },
+      "by_stratum": {
+        "codenet:q0": 126,
+        "codenet:q1": 124,
+        "codenet:q2": 125,
+        "codenet:q3": 125,
+        "exebench:q0": 126,
+        "exebench:q1": 134,
+        "exebench:q2": 116,
+        "exebench:q3": 124
+      },
+      "count": 1000,
+      "filename": "shard_2.jsonl",
+      "max_gap_bytes": 1478,
+      "mean_gap_bytes": 99.328,
+      "median_gap_bytes": 54.0,
+      "min_gap_bytes": 1,
+      "sha256": "7daa017daffa2245c082c19f2eabdb5822856e6f02d23f0a0fda81d39b6df472",
+      "shard_id": 2
+    },
+    "3": {
+      "by_dataset": {
+        "codenet": 500,
+        "exebench": 500
+      },
+      "by_gap_bucket": {
+        "q0": 252,
+        "q1": 258,
+        "q2": 240,
+        "q3": 250
+      },
+      "by_stratum": {
+        "codenet:q0": 126,
+        "codenet:q1": 124,
+        "codenet:q2": 125,
+        "codenet:q3": 125,
+        "exebench:q0": 126,
+        "exebench:q1": 134,
+        "exebench:q2": 115,
+        "exebench:q3": 125
+      },
+      "count": 1000,
+      "filename": "shard_3.jsonl",
+      "max_gap_bytes": 1404,
+      "mean_gap_bytes": 100.176,
+      "median_gap_bytes": 55.0,
+      "min_gap_bytes": 2,
+      "sha256": "0d8940772f5b4514248ce96fe9e2865e4478b634c13f1349c7dc14fbc3e8665b",
+      "shard_id": 3
+    },
+    "4": {
+      "by_dataset": {
+        "codenet": 500,
+        "exebench": 500
+      },
+      "by_gap_bucket": {
+        "q0": 251,
+        "q1": 259,
+        "q2": 240,
+        "q3": 250
+      },
+      "by_stratum": {
+        "codenet:q0": 126,
+        "codenet:q1": 124,
+        "codenet:q2": 125,
+        "codenet:q3": 125,
+        "exebench:q0": 125,
+        "exebench:q1": 135,
+        "exebench:q2": 115,
+        "exebench:q3": 125
+      },
+      "count": 1000,
+      "filename": "shard_4.jsonl",
+      "max_gap_bytes": 1258,
+      "mean_gap_bytes": 99.506,
+      "median_gap_bytes": 54.0,
+      "min_gap_bytes": 1,
+      "sha256": "bc71bce2ce275f35e8c3fdc6634797a7eaf2c0870aea722d95f9c7d17cdd1513",
+      "shard_id": 4
+    }
+  },
+  "stratify_by": [
+    "dataset",
+    "gap_bucket"
+  ],
+  "total_records": 5000
+}

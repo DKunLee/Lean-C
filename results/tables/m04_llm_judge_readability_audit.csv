@@ -1,0 +1,9 @@
+system,sampled_n,mean_rating,median_rating,succeeded_n,succeeded_mean,failed_n,failed_mean,cleaner_ge4,comparable_eq3,worse_le2,broken_eq1,obfuscated_flagged
+original,8,3.0,3.0,0,,8,3.0,0,8,0,0,0
+clang-tidy,11,2.909,3.0,0,,11,2.909,0,10,1,0,0
+qwen1.5b_nft,2,3.0,3.0,0,,2,3.0,0,2,0,0,0
+qwen7b_nft,8,3.125,4.0,1,4.0,7,3.0,5,1,2,2,2
+qwen1.5b_ft,7,3.0,4.0,1,3.0,6,3.0,4,1,2,2,0
+comparator,6,4.0,4.0,3,4.333,3,3.667,5,1,0,0,0
+qwen7b_ft,8,3.625,3.5,6,3.833,2,3.0,4,4,0,0,0
+ALL,50,3.22,3.0,11,3.909,39,3.026,18,27,5,4,2

@@ -1,0 +1,48 @@
+
+# Fixed-compiler configuration for -O0 vs. -Oz size measurement.
+# Milestone 1: Reproducible Clang compilation.
+
+compiler:
+  name: clang
+  binary: clang-19
+  cxx_binary: clang++-19
+  version: "19.1.1"
+
+  # Target architecture and object format
+  target: x86_64-pc-linux-gnu
+  architecture: x86-64
+  object_format: ELF
+
+  # C language standard (gnu11 enables POSIX/GNU extensions used in ExeBench C code)
+  standard: gnu11
+
+  # Optimization levels
+  unoptimized_flag: -O0
+  size_optimized_flag: -Oz
+
+  # Consistent compilation behavior
+  compile_object_only: true
+  timeout_seconds: 15
+  run_timeout_seconds: 5
+  exebench_clib_dir: env/exebench_clib
+
+  # Shared flags applied to BOTH compilation modes
+  common_flags:
+    - -march=x86-64
+    - -fno-ident
+
+measurement:
+  primary_sections:
+    - .text
+
+  diagnostic_sections:
+    - .rodata
+    - .data
+
+  exclude_non_positive_gap: true
+
+guardrails:
+  reject_inline_asm: true
+  reject_compiler_pragmas: true
+  reject_codegen_attributes: true
+  reject_builtins: true

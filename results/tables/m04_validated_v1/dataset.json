@@ -1,0 +1,67 @@
+{
+  "codenet": {
+    "excluded": {
+      "buckets": {},
+      "mean_gap_bytes": null,
+      "n": 0
+    },
+    "inconclusive": 0,
+    "original": {
+      "buckets": {
+        "q0": 64,
+        "q1": 62,
+        "q2": 61,
+        "q3": 63
+      },
+      "mean_gap_bytes": 76.452,
+      "n": 250
+    },
+    "reasons": {},
+    "validated": {
+      "buckets": {
+        "q0": 64,
+        "q1": 62,
+        "q2": 61,
+        "q3": 63
+      },
+      "mean_gap_bytes": 76.452,
+      "n": 250
+    }
+  },
+  "exebench": {
+    "excluded": {
+      "buckets": {
+        "q0": 5,
+        "q1": 19,
+        "q2": 23,
+        "q3": 7
+      },
+      "mean_gap_bytes": 84.05555555555556,
+      "n": 54
+    },
+    "inconclusive": 1,
+    "original": {
+      "buckets": {
+        "q0": 65,
+        "q1": 60,
+        "q2": 62,
+        "q3": 63
+      },
+      "mean_gap_bytes": 113.464,
+      "n": 250
+    },
+    "reasons": {
+      "asan_memory_error": 54
+    },
+    "validated": {
+      "buckets": {
+        "q0": 60,
+        "q1": 41,
+        "q2": 39,
+        "q3": 56
+      },
+      "mean_gap_bytes": 121.56632653061224,
+      "n": 196
+    }
+  }
+}

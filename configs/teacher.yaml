@@ -1,0 +1,58 @@
+# Multi-teacher sharded rewrite generation and pair filtering settings (Stage 2).
+# Each team member generates ONLY their assigned shard (0..4) into raw/shard_<k>_<teacher>.jsonl
+# using the uniform JSONL provenance schema documented in data/README.md.
+teacher:
+  prompt_version: v1
+  pilot_size: 200
+  temperature: 0.2
+  top_p: 0.95
+  max_new_tokens: 1024
+  num_candidates: 1
+  max_model_len: 4096
+  output_format: full_c_source
+  # Primary Apache-2.0 Colab vLLM teacher candidates (zero external API spend).
+  colab_vllm_candidates:
+    - provider: vllm
+      model_id: Qwen/Qwen3-Coder-30B-A3B-Instruct
+      license: apache-2.0
+    - provider: vllm
+      model_id: Qwen/Qwen2.5-Coder-32B-Instruct
+      license: apache-2.0
+  # Optional serverless open-weight API defaults; teammates may override via CLI flags.
+  open_weight_defaults:
+    - provider: openrouter
+      model_id: qwen/qwen3-coder
+      license: apache-2.0
+    - provider: openrouter
+      model_id: deepseek/deepseek-v3.2
+      license: mit
+
+readability:
+  enforce_gate: true
+  max_line_length: 240
+  min_line_ratio_for_multiline: 0.15
+  audit_sample_size: 30
+
+paths:
+  shards_dir: data/teacher_pairs/shards
+  raw_dir: data/teacher_pairs/raw
+  filtered_dir: data/teacher_pairs/filtered
+  accepted_pairs_path: data/teacher_pairs/filtered/data_succeed.jsonl
+  failed_rewrites_path: data/teacher_pairs/filtered/data_failed.jsonl
+
+schema:
+  open_weight_licenses:
+    - apache-2.0
+    - mit
+    - bsd-3-clause
+    - bsd-2-clause
+  required_fields:
+    - program_id
+    - shard_id
+    - dataset
+    - teacher_provider
+    - teacher_model
+    - teacher_license
+    - prompt_version
+    - original_code
+    - rewritten_code

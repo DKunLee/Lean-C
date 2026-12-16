@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# C build and binary artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.so
+*.dylib
+*.a
+*.dSYM/
+a.out
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# Large datasets, run logs, and model checkpoints (store on shared Drive / HF Hub)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/filter_report.json
+!data/processed/shard_manifest.json
+data/teacher_pairs/*
+!data/teacher_pairs/.gitkeep
+!data/teacher_pairs/shards/
+data/teacher_pairs/shards/*
+!data/teacher_pairs/shards/.gitkeep
+!data/teacher_pairs/raw/
+data/teacher_pairs/raw/*
+!data/teacher_pairs/raw/.gitkeep
+!data/teacher_pairs/filtered/
+data/teacher_pairs/filtered/*
+!data/teacher_pairs/filtered/.gitkeep
+results/runs/*
+!results/runs/.gitkeep
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.gguf
+*.tar.gz
+*.zip
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

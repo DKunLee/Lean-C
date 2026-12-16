@@ -1,0 +1,44 @@
+# Resolve these choices BEFORE the single test run. Paths are relative to the repo root.
+evaluation:
+  test_splits:
+    exebench: data/processed/exebench_test.jsonl
+    codenet: data/processed/codenet_test.jsonl
+  compiler_config: configs/compiler.yaml
+  results_dir: results
+  run_id: m04_validated_v1
+  preflight:
+    expected_original_counts: {codenet: 250, exebench: 250}
+    asan_exebench: true
+  workers: 2
+  batch_size: 1  # local inference only, overridable per model
+  prompt_version: v1
+  max_new_tokens: 1024
+  k: 3  # greedy first, then k-1 samples for generative systems
+  temperature: 0.6
+  top_p: 0.95
+  seed: 42
+  readability:
+    max_line_length: 240
+    min_line_ratio_for_multiline: 0.15
+  audit_size: 50
+
+# Each model produces a matched LLM_nft and LLM_ft system.
+models:
+  qwen1.5b:
+    revision: "2e1fd397ee46e1388853d2af2c993145b0f1098a"
+    config: configs/sft_t4.yaml
+    adapter: checkpoints/m03_qwen1.5b/final_adapter
+  qwen7b:
+    revision: "c03e6d358207e414f1eca0bb1891e29f1db0e242"
+    config: configs/sft_t4_7b.yaml
+    adapter: checkpoints/m03_qwen7b_t4/final_adapter
+
+baselines:
+  identity_original: true
+  c_linter:
+    tool: clang-tidy-19
+    checks: '-*,readability-braces-around-statements,readability-redundant-control-flow'
+    timeout: 30
+  # Required for the full comparison. Add a named M2 backend before running.
+  commercial_llms: {}
+    # comparator: {provider: openai, model: APPROVED_MODEL_ID}

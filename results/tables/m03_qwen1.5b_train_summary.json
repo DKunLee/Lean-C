@@ -1,0 +1,30 @@
+{
+  "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "final_adapter": "checkpoints/m03_qwen1.5b/final_adapter",
+  "best_checkpoint": "checkpoints/m03_qwen1.5b/checkpoint-238",
+  "best_holdout_loss": 0.11066211014986038,
+  "global_step": 238,
+  "train_runtime_s": 3127.6754,
+  "train_loss": 0.10570032606605723,
+  "resumed_from": null,
+  "loss_curves": {
+    "json": "checkpoints/m03_qwen1.5b/loss_history.json",
+    "png": "checkpoints/m03_qwen1.5b/loss_curve.png"
+  },
+  "gpu": "Tesla T4",
+  "pair_stats": {
+    "rows_read": 2019,
+    "skipped_not_succeeded": 0,
+    "skipped_empty_code": 0,
+    "skipped_duplicate": 0,
+    "skipped_missing_reference": 0,
+    "examples": 2019,
+    "by_dataset": {
+      "codenet": 1304,
+      "exebench": 715
+    }
+  },
+  "train_examples": 1902,
+  "holdout_examples": 109,
+  "dropped_over_max_seq_length": 8
+}

@@ -1,0 +1,247 @@
+{
+  "qwen1.5b_ft": {
+    "overall": {
+      "n": 500,
+      "success_at_1": 0.258,
+      "mean_relative_gap_reduction": 0.09103549682818136,
+      "compile_pass_rate": 0.954,
+      "test_pass_rate": 0.73,
+      "smaller_oz_larger_gap_rate": 0.062,
+      "failure_taxonomy": {
+        "compile_error_o0": 23,
+        "smaller_oz_larger_gap": 31,
+        "test_output_mismatch": 101,
+        "oz_size_regression": 36,
+        "test_timeout": 5,
+        "test_runtime_error": 6,
+        "gap_not_reduced": 169
+      }
+    },
+    "by_dataset": {
+      "codenet": {
+        "n": 250,
+        "success_at_1": 0.36,
+        "mean_relative_gap_reduction": 0.1446882332421914,
+        "compile_pass_rate": 0.944,
+        "test_pass_rate": 0.748,
+        "smaller_oz_larger_gap_rate": 0.088,
+        "failure_taxonomy": {
+          "compile_error_o0": 14,
+          "smaller_oz_larger_gap": 22,
+          "test_output_mismatch": 45,
+          "oz_size_regression": 26,
+          "test_timeout": 2,
+          "test_runtime_error": 2,
+          "gap_not_reduced": 49
+        }
+      },
+      "exebench": {
+        "n": 250,
+        "success_at_1": 0.156,
+        "mean_relative_gap_reduction": 0.0373827604141713,
+        "compile_pass_rate": 0.964,
+        "test_pass_rate": 0.712,
+        "smaller_oz_larger_gap_rate": 0.036,
+        "failure_taxonomy": {
+          "gap_not_reduced": 120,
+          "test_output_mismatch": 56,
+          "test_runtime_error": 4,
+          "smaller_oz_larger_gap": 9,
+          "compile_error_o0": 9,
+          "oz_size_regression": 10,
+          "test_timeout": 3
+        }
+      }
+    },
+    "system": "qwen1.5b_ft",
+    "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "adapter": "checkpoints/m03_qwen1.5b/final_adapter",
+    "val_files": [
+      "data/processed/exebench_val.jsonl",
+      "data/processed/codenet_val.jsonl"
+    ]
+  },
+  "qwen1.5b_nft": {
+    "overall": {
+      "n": 500,
+      "success_at_1": 0.038,
+      "mean_relative_gap_reduction": 0.0077296695486804455,
+      "compile_pass_rate": 0.506,
+      "test_pass_rate": 0.442,
+      "smaller_oz_larger_gap_rate": 0.006,
+      "failure_taxonomy": {
+        "compile_error_o0": 71,
+        "multi_function": 176,
+        "gap_not_reduced": 182,
+        "oz_size_regression": 17,
+        "test_runtime_error": 5,
+        "test_output_mismatch": 27,
+        "smaller_oz_larger_gap": 3
+      }
+    },
+    "by_dataset": {
+      "codenet": {
+        "n": 250,
+        "success_at_1": 0.02,
+        "mean_relative_gap_reduction": 0.0022591207551513758,
+        "compile_pass_rate": 0.104,
+        "test_pass_rate": 0.088,
+        "smaller_oz_larger_gap_rate": 0.0,
+        "failure_taxonomy": {
+          "compile_error_o0": 49,
+          "multi_function": 175,
+          "gap_not_reduced": 15,
+          "oz_size_regression": 2,
+          "test_runtime_error": 2,
+          "test_output_mismatch": 2
+        }
+      },
+      "exebench": {
+        "n": 250,
+        "success_at_1": 0.056,
+        "mean_relative_gap_reduction": 0.013200218342209516,
+        "compile_pass_rate": 0.908,
+        "test_pass_rate": 0.796,
+        "smaller_oz_larger_gap_rate": 0.012,
+        "failure_taxonomy": {
+          "gap_not_reduced": 167,
+          "compile_error_o0": 22,
+          "oz_size_regression": 15,
+          "multi_function": 1,
+          "smaller_oz_larger_gap": 3,
+          "test_output_mismatch": 25,
+          "test_runtime_error": 3
+        }
+      }
+    },
+    "system": "qwen1.5b_nft",
+    "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "adapter": null,
+    "val_files": [
+      "data/processed/exebench_val.jsonl",
+      "data/processed/codenet_val.jsonl"
+    ]
+  },
+  "qwen7b_t4_ft": {
+    "overall": {
+      "n": 500,
+      "success_at_1": 0.326,
+      "mean_relative_gap_reduction": 0.10107921642828245,
+      "compile_pass_rate": 0.984,
+      "test_pass_rate": 0.836,
+      "smaller_oz_larger_gap_rate": 0.078,
+      "failure_taxonomy": {
+        "oz_size_regression": 61,
+        "smaller_oz_larger_gap": 39,
+        "test_output_mismatch": 70,
+        "gap_not_reduced": 155,
+        "test_timeout": 2,
+        "compile_error_o0": 8,
+        "test_runtime_error": 2
+      }
+    },
+    "by_dataset": {
+      "codenet": {
+        "n": 250,
+        "success_at_1": 0.396,
+        "mean_relative_gap_reduction": 0.14488151243266487,
+        "compile_pass_rate": 0.992,
+        "test_pass_rate": 0.872,
+        "smaller_oz_larger_gap_rate": 0.088,
+        "failure_taxonomy": {
+          "oz_size_regression": 34,
+          "smaller_oz_larger_gap": 22,
+          "test_output_mismatch": 29,
+          "gap_not_reduced": 63,
+          "test_timeout": 1,
+          "compile_error_o0": 2
+        }
+      },
+      "exebench": {
+        "n": 250,
+        "success_at_1": 0.256,
+        "mean_relative_gap_reduction": 0.05727692042390001,
+        "compile_pass_rate": 0.976,
+        "test_pass_rate": 0.8,
+        "smaller_oz_larger_gap_rate": 0.068,
+        "failure_taxonomy": {
+          "gap_not_reduced": 92,
+          "smaller_oz_larger_gap": 17,
+          "oz_size_regression": 27,
+          "test_output_mismatch": 41,
+          "test_runtime_error": 2,
+          "test_timeout": 1,
+          "compile_error_o0": 6
+        }
+      }
+    },
+    "system": "qwen7b_t4_ft",
+    "base_model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "adapter": "checkpoints/m03_qwen7b_t4/final_adapter",
+    "val_files": [
+      "data/processed/exebench_val.jsonl",
+      "data/processed/codenet_val.jsonl"
+    ]
+  },
+  "qwen7b_t4_nft": {
+    "overall": {
+      "n": 500,
+      "success_at_1": 0.256,
+      "mean_relative_gap_reduction": 0.06734648674716533,
+      "compile_pass_rate": 0.96,
+      "test_pass_rate": 0.848,
+      "smaller_oz_larger_gap_rate": 0.084,
+      "failure_taxonomy": {
+        "oz_size_regression": 67,
+        "gap_not_reduced": 187,
+        "test_runtime_error": 7,
+        "smaller_oz_larger_gap": 42,
+        "test_output_mismatch": 47,
+        "compile_error_o0": 20,
+        "test_timeout": 2
+      }
+    },
+    "by_dataset": {
+      "codenet": {
+        "n": 250,
+        "success_at_1": 0.308,
+        "mean_relative_gap_reduction": 0.08993793266326149,
+        "compile_pass_rate": 0.968,
+        "test_pass_rate": 0.88,
+        "smaller_oz_larger_gap_rate": 0.12,
+        "failure_taxonomy": {
+          "oz_size_regression": 44,
+          "gap_not_reduced": 69,
+          "test_runtime_error": 6,
+          "smaller_oz_larger_gap": 30,
+          "test_output_mismatch": 14,
+          "compile_error_o0": 8,
+          "test_timeout": 2
+        }
+      },
+      "exebench": {
+        "n": 250,
+        "success_at_1": 0.204,
+        "mean_relative_gap_reduction": 0.04475504083106917,
+        "compile_pass_rate": 0.952,
+        "test_pass_rate": 0.816,
+        "smaller_oz_larger_gap_rate": 0.048,
+        "failure_taxonomy": {
+          "gap_not_reduced": 118,
+          "smaller_oz_larger_gap": 12,
+          "oz_size_regression": 23,
+          "compile_error_o0": 12,
+          "test_output_mismatch": 33,
+          "test_runtime_error": 1
+        }
+      }
+    },
+    "system": "qwen7b_t4_nft",
+    "base_model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "adapter": null,
+    "val_files": [
+      "data/processed/exebench_val.jsonl",
+      "data/processed/codenet_val.jsonl"
+    ]
+  }
+}

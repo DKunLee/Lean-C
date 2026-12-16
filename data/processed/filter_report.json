@@ -1,0 +1,115 @@
+{
+  "config": {
+    "datasets": [
+      "exebench",
+      "codenet"
+    ],
+    "max_eval_per_dataset": 250,
+    "max_tokens": 2048,
+    "max_train_per_dataset": 2500,
+    "num_shards": 5,
+    "seed": 42
+  },
+  "cross_split_dedup_dropped": {
+    "codenet_test": 0,
+    "codenet_train": 32,
+    "codenet_val": 0,
+    "exebench_test": 0,
+    "exebench_train": 0,
+    "exebench_val": 0
+  },
+  "final_split_counts": {
+    "codenet_test": 250,
+    "codenet_train": 2500,
+    "codenet_val": 250,
+    "exebench_test": 250,
+    "exebench_train": 2500,
+    "exebench_val": 250
+  },
+  "per_split": {
+    "codenet_test": {
+      "accepted": 250,
+      "dropped_banned_construct": 2,
+      "dropped_compile_fail": 22,
+      "dropped_cross_split_duplicate": 0,
+      "dropped_duplicate": 0,
+      "dropped_non_positive_gap": 19,
+      "dropped_not_single_function": 98,
+      "dropped_status_or_missing_io": 414,
+      "dropped_test_fail_or_nondeterministic": 16,
+      "dropped_token_cap": 4,
+      "final_accepted": 250,
+      "raw_seen": 825
+    },
+    "codenet_train": {
+      "accepted": 2500,
+      "dropped_banned_construct": 23,
+      "dropped_compile_fail": 952,
+      "dropped_cross_split_duplicate": 32,
+      "dropped_duplicate": 65,
+      "dropped_non_positive_gap": 84,
+      "dropped_not_single_function": 5731,
+      "dropped_status_or_missing_io": 8285,
+      "dropped_test_fail_or_nondeterministic": 67,
+      "dropped_token_cap": 34,
+      "final_accepted": 2500,
+      "raw_seen": 17773
+    },
+    "codenet_val": {
+      "accepted": 250,
+      "dropped_banned_construct": 3,
+      "dropped_compile_fail": 25,
+      "dropped_cross_split_duplicate": 0,
+      "dropped_duplicate": 1,
+      "dropped_non_positive_gap": 11,
+      "dropped_not_single_function": 90,
+      "dropped_status_or_missing_io": 456,
+      "dropped_test_fail_or_nondeterministic": 16,
+      "dropped_token_cap": 0,
+      "final_accepted": 250,
+      "raw_seen": 852
+    },
+    "exebench_test": {
+      "accepted": 250,
+      "dropped_banned_construct": 16,
+      "dropped_compile_fail": 35,
+      "dropped_cross_split_duplicate": 0,
+      "dropped_duplicate": 0,
+      "dropped_non_positive_gap": 0,
+      "dropped_not_single_function": 0,
+      "dropped_status_or_missing_io": 0,
+      "dropped_test_fail_or_nondeterministic": 9,
+      "dropped_token_cap": 1,
+      "final_accepted": 250,
+      "raw_seen": 311
+    },
+    "exebench_train": {
+      "accepted": 2500,
+      "dropped_banned_construct": 76,
+      "dropped_compile_fail": 484,
+      "dropped_cross_split_duplicate": 0,
+      "dropped_duplicate": 0,
+      "dropped_non_positive_gap": 2,
+      "dropped_not_single_function": 0,
+      "dropped_status_or_missing_io": 1057,
+      "dropped_test_fail_or_nondeterministic": 81,
+      "dropped_token_cap": 5,
+      "final_accepted": 2500,
+      "raw_seen": 4205
+    },
+    "exebench_val": {
+      "accepted": 250,
+      "dropped_banned_construct": 15,
+      "dropped_compile_fail": 31,
+      "dropped_cross_split_duplicate": 0,
+      "dropped_duplicate": 0,
+      "dropped_non_positive_gap": 0,
+      "dropped_not_single_function": 0,
+      "dropped_status_or_missing_io": 0,
+      "dropped_test_fail_or_nondeterministic": 8,
+      "dropped_token_cap": 1,
+      "final_accepted": 250,
+      "raw_seen": 305
+    }
+  }
+}
